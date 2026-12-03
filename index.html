@@ -6,8 +6,12 @@
   <title>VibeHelm: one window for your coding agents</title>
   <meta name="description" content="VibeHelm runs Claude Code, Codex, OpenCode, Antigravity, Cline and MiniMax MCode side by side on Windows, and shows which one needs you. In alpha, from Datum Foundry Nine.">
   <meta property="og:title" content="VibeHelm">
-  <meta property="og:description" content="One window for your coding agents. In alpha on Windows.">
-  <meta property="og:image" content="https://vibehelm.co.uk/img/vibe-code.webp">
+  <meta property="og:description" content="One window for your coding agents, and Indie Studio: tell Riley, your AI producer, the game you want to make. In alpha on Windows.">
+  <meta property="og:image" content="https://vibehelm.co.uk/img/og-indie-studio.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:url" content="https://vibehelm.co.uk/">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#101a24">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
@@ -20,6 +24,7 @@
         <span class="wordmark">VibeHelm</span>
       </a>
       <nav class="nav" aria-label="Main">
+        <a href="#indie-studio">Indie Studio</a>
         <a href="#modes">What's in it</a>
         <a href="#status">Status</a>
         <a class="btn btn-small" href="mailto:hello@datumfoundrynine.co.uk?subject=VibeHelm">Get in touch</a>
@@ -37,12 +42,72 @@
       </p>
       <div class="cta">
         <a class="btn" href="mailto:hello@datumfoundrynine.co.uk?subject=VibeHelm%20early%20access">Ask about early access</a>
-        <a class="btn btn-ghost" href="#modes">See what's in it</a>
+        <a class="btn btn-ghost" href="#indie-studio">Meet Riley, your AI producer</a>
       </div>
       <figure class="shot shot-hero">
         <img src="img/vibe-code.webp" width="1600" height="900"
              alt="VibeHelm Vibe Code mode: six agents in a grid of terminals, an agent list with each agent's state, and the Coordinator panel">
       </figure>
+    </section>
+
+
+    <section id="indie-studio" class="wrap section indie">
+      <p class="eyebrow">Indie Studio <span class="tag tag-new">New in the alpha</span></p>
+      <h2>Make a game with Riley, your AI producer.</h2>
+      <p class="section-lead indie-lead">
+        Tell Riley the game you want to make. She turns it into a plan, keeps a 15-strong team of specialist
+        AI agents working on it, and comes back to you when there's a call only you can make.
+      </p>
+      <figure class="shot">
+        <img src="img/indie-riley.webp" width="1600" height="901" loading="lazy"
+             alt="Indie Studio overview: Riley the producer, the Vibe Tycoon game card, and Riley's next steps with a question offering four clear options">
+      </figure>
+
+      <ol class="steps">
+        <li class="card">
+          <span class="step-num" aria-hidden="true">1</span>
+          <h3>Pitch your idea</h3>
+          <p>Riley shapes it into milestones and features, each with clear checks for when it counts as done.</p>
+        </li>
+        <li class="card">
+          <span class="step-num" aria-hidden="true">2</span>
+          <h3>Make the calls</h3>
+          <p>When a choice matters, she asks with a few clear options and the trade-off spelled out. You pick, the team carries on.</p>
+        </li>
+        <li class="card">
+          <span class="step-num" aria-hidden="true">3</span>
+          <h3>Play the builds</h3>
+          <p>The team builds it, a separate QA check reviews the work, and you get a playable build to try.</p>
+        </li>
+      </ol>
+
+      <div class="feature feature-split">
+        <div class="feature-text">
+          <h3>Proving it on our own game</h3>
+          <p>We're making <strong>Vibe Tycoon</strong>, a sim about running a one-person AI studio, with Indie Studio. It has 15 verified builds so far, each one playable straight from the Playtest page.</p>
+          <ul class="ticks">
+            <li><strong>Playtest</strong>: play the latest build, report what you find and send it back to the team</li>
+            <li><strong>Decisions</strong>: every open question in one place, with options to pick from</li>
+            <li><strong>Assets</strong>: the art the game needs and how far along it is</li>
+            <li><strong>Production</strong>: milestones, progress and what's next</li>
+          </ul>
+        </div>
+        <figure class="shot">
+          <img src="img/indie-playtest.webp" width="1400" height="1051" loading="lazy"
+               alt="Playtest page for Vibe Tycoon: 15 registered builds, 15 verified, with a Play button on each build">
+        </figure>
+      </div>
+
+      <div class="feature feature-split reverse">
+        <div class="feature-text">
+          <h3>Every feature, traceable</h3>
+          <p>Each feature shows what it has to do, the decision and design behind it, and the tasks that built and reviewed it. Want it changed? Describe what should be different and review the impact before anything moves.</p>
+        </div>
+        <figure class="shot shot-tall">
+          <img src="img/indie-feature.webp" width="970" height="1208" loading="lazy"
+               alt="A Vibe Tycoon feature card marked Done, with its acceptance criteria ticked and links to the decision, design and tasks behind it">
+        </figure>
+      </div>
     </section>
 
     <section id="modes" class="wrap section">
@@ -106,11 +171,7 @@
     <section class="wrap section">
       <h2>Coming soon</h2>
       <p class="section-lead">These are in progress and not in the current build yet.</p>
-      <div class="cards">
-        <article class="card">
-          <h3>Indie Studio <span class="tag">Coming soon</span></h3>
-          <p>A small game team of agents with a producer, designers and QA, working from one plan. It runs today as a separate app and is being brought into VibeHelm.</p>
-        </article>
+      <div class="cards cards-3">
         <article class="card">
           <h3>Studio <span class="tag">Coming soon</span></h3>
           <p>Record and narrate what your agents are doing, for devlogs and demos.</p>
