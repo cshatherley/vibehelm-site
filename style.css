@@ -107,3 +107,13 @@ h3 { margin: 0 0 8px; font-size: 23px; letter-spacing: -0.01em; display: flex; f
   .steps, .cards-3 { grid-template-columns: 1fr; }
   .shot-tall { max-width: 100%; }
 }
+
+/* Indie Studio tour video */
+.tour { display: grid; grid-template-columns: 3fr 2fr; gap: 40px; align-items: center; margin-top: 8px; }
+.tour-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--chrome); }
+.tour-video figcaption { padding: 10px 16px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--soft-border); }
+.tour-text p { margin: 0 0 12px; color: var(--secondary); }
+.tour-text strong { color: var(--text); }
+@media (max-width: 820px) {
+  .tour { grid-template-columns: 1fr; gap: 20px; }
+}
